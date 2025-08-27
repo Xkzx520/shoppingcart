@@ -1,0 +1,10 @@
+debug/book.o
+debug/cart_item.o
+debug/checkoutSystem.o
+debug/filestream.o
+debug/main.o
+debug/mainwindow.o
+debug/member.o
+debug/shopping_cart.o
+debug/moc_filestream.o
+debug/moc_mainwindow.o

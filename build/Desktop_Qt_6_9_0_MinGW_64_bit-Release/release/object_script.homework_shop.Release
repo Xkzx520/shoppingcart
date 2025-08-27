@@ -1,0 +1,10 @@
+release/book.o
+release/cart_item.o
+release/checkoutSystem.o
+release/filestream.o
+release/main.o
+release/mainwindow.o
+release/member.o
+release/shopping_cart.o
+release/moc_filestream.o
+release/moc_mainwindow.o
